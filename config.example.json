@@ -1,0 +1,38 @@
+{
+  "data": {
+    "matrix_npy": "data/proteins.npy",
+    "matrix_ids_csv": "data/matrix_ids.csv",
+    "protein_manifest_csv": "data/protein_manifest.csv",
+    "participants_csv": "data/participants.csv",
+    "teacher_scores_csv": "data/teacher_scores.csv"
+  },
+  "experiment": {
+    "outcome": "AMD",
+    "split_id": 0,
+    "initialization_seed": 2026091801,
+    "batch_seed": 2026091801,
+    "batch_stream_index": 0
+  },
+  "model": {
+    "n_features": 2918,
+    "d_model": 64,
+    "nhead": 4,
+    "encoder_layers": 2,
+    "feedforward_dim": 128,
+    "latent_dim": 32,
+    "dropout": 0.1
+  },
+  "training": {
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "effective_batch_size": 64,
+    "microbatch_size": 4,
+    "inference_batch_size": 8,
+    "max_epochs": 120,
+    "patience": 5,
+    "teacher_loss_weight": 1.0,
+    "conditional_nfl_loss_weight": 0.25,
+    "reconstruction_loss_weight": 0.05
+  },
+  "output_dir": "outputs/amd_run"
+}
